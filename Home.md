@@ -16,7 +16,16 @@ Typesetter Helper formats text files to better be able to typeset from them. Its
 * Removes lines containing Asian characters
 * Keeps lines containing punctuation, Latin alphabet characters+variations with diacritics, and numbers.
 
-### Remove Speaker labels
+### Remove speaker labels
 * Removes speaker labels(e.g. the "Bob: " from "Bob: Hello!")
 * Keeps SFX labels
 * Ask for user validation if the label has more than one space in it. This helps prevent cases like "I have only one condition: die" removing "I have only one condition:"
+
+### Truncate tildes
+* Truncates multiple tildes to single ones
+
+### Truncate ellipses
+* Truncates multiple ellipses(as three periods) to single ones
+
+### Remove blank lines
+* Removes blank lines from file
